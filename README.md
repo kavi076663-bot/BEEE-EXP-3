@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | v.kaviarasu| **Reg. No.:** |212225230132 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |12.11.2026 | **Batch / Section:** | 26OD2200|
 
 ---
 
